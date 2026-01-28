@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+nav{
+  height: 10%;
+  width: 100%;
+  position: fixed;
+  display: flex;
+  padding-left: 20px;
+  padding-right: 20px;
+  z-index: 999;
+
+}
+.box{
+  height: 100%;
+  width: calc(100%/3);
+
+  align-items: center;
+  display: flex;
+
+}
+.box .circle{
+  height: 40px;
+  width: 40px;
+  background-color:#1B1C1E;
+  border-radius: 50px;
+  color: white;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  position: relative;
+}
+.box p{
+  font-size: 16px;
+}
+.circle h1{
+  position: absolute;
+  bottom: -5%;
+  font-size: 30px;
+  scale: 1.5;
+}
+.middle{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.middle p:nth-child(1){
+  color: grey;
+}
+.right{
+  display: flex;
+  align-items: center;
+  justify-content: end;
+}
+.right button{
+  background-color: #1B1C1E;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 50px;
+}
+.hero{
+  height: 100%;
+  width: 100%;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.hero h1{
+  font-size: 400px;
+  color: #BEFF03;
+}
+.hero h2{
+  font-size: 80px;
+  color: #1B1C1E;
+  text-align: center;
+  line-height: 1;
+  position: absolute;
+}
+.side{
+  width: 5%;
+  height: 100%;
+  position: fixed;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 70px;
+}
+.side p{
+  font-weight: 500;
+  rotate: -90deg;
+}
